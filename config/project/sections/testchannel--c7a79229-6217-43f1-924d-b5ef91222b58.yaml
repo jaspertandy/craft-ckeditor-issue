@@ -1,0 +1,16 @@
+defaultPlacement: end
+enableVersioning: true
+entryTypes:
+  -
+    uid: 43335d9c-7d2d-4318-910c-ee5153fa616b # TestEntryType
+handle: testchannel
+maxAuthors: 1
+name: TestChannel
+propagationMethod: all
+siteSettings:
+  c20ab2f6-6fda-4e2e-8720-910f2cfd5725: # Test
+    enabledByDefault: true
+    hasUrls: false
+    template: null
+    uriFormat: null
+type: channel

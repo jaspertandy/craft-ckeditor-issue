@@ -1,0 +1,23 @@
+rebase_upstream:
+  variables:
+    UPSTREAM_REPO: https://github.com/craftcms/craft.git
+    UPSTREAM_BRANCH: 5.x
+  script:
+    # We need to setup some config so git knows who we are
+    - git remote set-url origin https://gitlab-upstream-tracker:${CI_PUSH_TOKEN}@svn.builtbybuffalo.com/${CI_PROJECT_PATH}.git
+    - git config user.email gitlab-upstream-tracker@builtbybuffalo.com
+    - git config user.name "GitLab Upstream Tracker"
+    # Make sure we have an upstream
+    - git remote remove upstream || true
+    - git remote add upstream $UPSTREAM_REPO
+    # Update the repository
+    - git pull origin $CI_COMMIT_REF_NAME
+    - git pull upstream $UPSTREAM_BRANCH
+    # Perform our merge
+    - git checkout -b $CI_COMMIT_REF_NAME || git checkout $CI_COMMIT_REF_NAME
+    - git reset --hard origin/$CI_COMMIT_REF_NAME
+    - git merge upstream/$UPSTREAM_BRANCH
+    - git status
+    - git push origin $CI_COMMIT_REF_NAME |& sed 's,'"${CI_PUSH_TOKEN}"',********,g'
+  only:
+    - schedules

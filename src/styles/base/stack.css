@@ -1,0 +1,20 @@
+.stack {
+  > * {
+    margin-top: var(--stack-gap);
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+}
+
+.stack--padding {
+  > * {
+    padding-top: var(--stack-gap);
+    margin-top: 0;
+
+    &:first-child {
+      padding-top: 0;
+    }
+  }
+}

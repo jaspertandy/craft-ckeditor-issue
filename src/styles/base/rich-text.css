@@ -1,0 +1,123 @@
+.rich-text {
+  --gap: 1.5rem;
+  --media-gap: 2rem;
+  line-height: 1.5;
+
+  @media (--medium-up) {
+    --media-gap: 2.5rem;
+  }
+
+  p,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  ol,
+  ul,
+  blockquote {
+    max-width: 55em;
+  }
+
+  > * + * {
+    margin-top: var(--gap);
+  }
+
+  a:not(.button) {
+    @mixin link;
+  }
+
+  ul {
+    padding-left: 1em;
+    list-style: disc;
+  }
+
+  ol {
+    padding-left: 1em;
+    list-style: decimal;
+  }
+
+  li {
+    margin-top: 0.5em;
+
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+
+  strong,
+  b {
+    font-weight: 700;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    &:first-child {
+      margin-top: 0;
+    }
+  }
+
+  img,
+  video,
+  figure,
+  svg,
+  iframe {
+    margin-top: var(--media-gap);
+    margin-bottom: var(--media-gap);
+  }
+
+  figure img {
+    margin-top: 0;
+    margin-bottom: 0;
+  }
+
+  video,
+  iframe {
+    max-width: 100%;
+  }
+
+  > {
+    img,
+    video,
+    figure,
+    svg,
+    iframe {
+      &:first-child {
+        margin-top: 0;
+      }
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  > p:first-child > {
+    img,
+    video,
+    figure,
+    svg,
+    iframe {
+      &:first-child {
+        margin-top: 0 !important;
+      }
+    }
+  }
+
+  > p:last-child > {
+    img,
+    video,
+    figure,
+    svg,
+    iframe {
+      &:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+  }
+}

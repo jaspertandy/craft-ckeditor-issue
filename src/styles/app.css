@@ -1,0 +1,11 @@
+/* Reset default browser styles using Destyle (https://github.com/nicolas-cusan/destyle.css) */
+@import-glob './reset/*.css';
+
+/* Minimal project base styles */
+@import-glob './base/*.css';
+
+/* Styles for all project components */
+@import-glob './components/*.css';
+
+/* Utility classes and overriding styles */
+@import-glob './helpers/*.css';

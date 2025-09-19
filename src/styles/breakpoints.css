@@ -1,0 +1,14 @@
+@custom-media --small-up (min-width: 30em); /* 480px */
+@custom-media --medium-up (min-width: 48em); /* 768px */
+@custom-media --large-up (min-width: 64em); /* 1024px */
+@custom-media --xl-up (min-width: 75em); /* 1200px */
+@custom-media --2xl-up (min-width: 90em); /* 1440px */
+
+@custom-media --xs-down (max-width: 29.9375em); /* 479px */
+@custom-media --small-down (max-width: 47.9375em); /* 767px */
+@custom-media --medium-down (max-width: 63.9375em); /* 1023px */
+@custom-media --large-down (max-width: 74.9375em); /* 1199px */
+@custom-media --xl-down (max-width: 89.9375em); /* 1439px */
+
+@custom-media --mobile-nav (max-width: 62.4375em); /* 999px */
+@custom-media --desktop-nav (min-width: 62.5em); /* 1000px */

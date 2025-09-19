@@ -1,0 +1,30 @@
+:root {
+  --global-width: 100%;
+  --container-padding: max(5vw, 1.25rem);
+}
+
+html {
+  height: 100%;
+  font-size: 100%;
+}
+
+body {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+img,
+svg {
+  display: block;
+  height: auto;
+  max-width: 100%;
+}
+
+.container {
+  @mixin container;
+}
+
+.main {
+  flex-grow: 1;
+}

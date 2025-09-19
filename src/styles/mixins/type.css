@@ -1,0 +1,15 @@
+/* Mixins for shared text styles, heading styles, link styles etc would typically go here */
+
+/* Text */
+
+@define-mixin text-base {
+  font-size: 1rem; /* 16px */
+}
+
+/* Titles */
+
+/* Links */
+
+@define-mixin link {
+  text-decoration: underline;
+}

@@ -1,0 +1,14 @@
+/* Destyle CSS reset: https://github.com/nicolas-cusan/destyle.css. */
+@import 'destyle.css';
+
+:focus {
+  @mixin focus-outline;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+small {
+  font-size: inherit;
+}

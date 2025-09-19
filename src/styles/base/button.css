@@ -1,0 +1,6 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  text-align: center;
+  line-height: 1.25;
+}

@@ -1,0 +1,10 @@
+html {
+  --color: var(--black);
+  --background: var(--white);
+  background-color: var(--background);
+}
+
+body {
+  color: var(--color);
+  background-color: var(--background);
+}
